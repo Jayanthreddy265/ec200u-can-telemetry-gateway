@@ -1,0 +1,23 @@
+# Real configuration and credentials - never commit
+config.json
+certs/
+*.pem
+*.pem.crt
+*.pem.key
+*.crt
+*.key
+
+# Python / MicroPython build artefacts
+__pycache__/
+*.pyc
+*.mpy
+
+# Local logs pulled from the device
+DATA/
+*.log
+
+# Editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

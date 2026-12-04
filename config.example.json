@@ -1,0 +1,14 @@
+{
+    "device_id": "YOUR_DEVICE_ID",
+    "mqtt_endpoint": "YOUR_ENDPOINT-ats.iot.YOUR_REGION.amazonaws.com",
+    "mqtt_port": 8883,
+    "certificate": "/usr/certs/device.pem.crt",
+    "private_key": "/usr/certs/private.pem.key",
+    "s3_bucket": "YOUR_BUCKET_NAME",
+    "aws_region": "YOUR_REGION",
+    "aws_access_key_id": "YOUR_ACCESS_KEY_ID",
+    "aws_secret_access_key": "YOUR_SECRET_ACCESS_KEY",
+    "ntp_host": "pool.ntp.org",
+    "topic_prefix": "telemetry",
+    "watchdog_s": 120
+}
